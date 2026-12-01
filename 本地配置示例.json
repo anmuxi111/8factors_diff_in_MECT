@@ -1,0 +1,7 @@
+{
+  "root": "./源数据",
+  "workbook": "./被试信息表.xlsx",
+  "output": "./重建EDF",
+  "allow_repeated_info": [],
+  "allow_outside_events": {}
+}
